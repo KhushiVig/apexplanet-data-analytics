@@ -297,3 +297,16 @@
 2026-12-07 17:39:33,714 | INFO | Churn model refreshed. Accuracy = 0.7900, Recall = 0.1633
 2026-12-07 17:39:33,741 | INFO | Exported KPI report workbook to /home/runner/work/apexplanet-data-analytics/apexplanet-data-analytics/outputs/pipeline_exports/apexplanet_pipeline_report_20261207_173933.xlsx
 2026-12-07 17:39:33,741 | INFO | Pipeline run completed successfully.
+2026-12-14 23:37:54,134 | INFO | Pipeline run started.
+2026-12-14 23:37:54,134 | INFO | Extracting data from raw source: /home/runner/work/apexplanet-data-analytics/apexplanet-data-analytics/data/raw/sample_-_superstore.xlsx
+2026-12-14 23:37:56,896 | INFO | Extracted 10194 rows and 21 columns.
+2026-12-14 23:37:56,896 | INFO | Cleaning dataset.
+2026-12-14 23:37:56,954 | INFO | No missing values found in core numeric columns.
+2026-12-14 23:37:57,037 | INFO | Saved cleaned dataset to /home/runner/work/apexplanet-data-analytics/apexplanet-data-analytics/data/processed/cleaned_superstore.csv
+2026-12-14 23:37:57,037 | INFO | Loading cleaned data into SQLite database: /home/runner/work/apexplanet-data-analytics/apexplanet-data-analytics/superstore.db
+2026-12-14 23:37:57,147 | INFO | Database refresh complete.
+2026-12-14 23:37:57,152 | INFO | KPI summary computed. Total Sales = 2326534.35, Total Profit = 292296.81
+2026-12-14 23:37:57,165 | INFO | Refreshing churn classification model.
+2026-12-14 23:37:57,218 | INFO | Churn model refreshed. Accuracy = 0.7900, Recall = 0.1633
+2026-12-14 23:37:57,246 | INFO | Exported KPI report workbook to /home/runner/work/apexplanet-data-analytics/apexplanet-data-analytics/outputs/pipeline_exports/apexplanet_pipeline_report_20261214_233757.xlsx
+2026-12-14 23:37:57,246 | INFO | Pipeline run completed successfully.
